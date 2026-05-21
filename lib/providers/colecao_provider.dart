@@ -19,7 +19,7 @@ class ColecaoProvider extends ChangeNotifier {
   bool _carregando = false;
   bool get carregando => _carregando;
 
-  // Filtros ativos
+  // Filtros ativosdddd
   String _buscaNome = '';
   String? _filtroCategoria;
   StatusItem? _filtroStatus;
